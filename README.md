@@ -3,15 +3,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 26 November 2026 - To: 03 December 2026
+From: 27 November 2026 - To: 04 December 2026
 
-Total Time: 18 hrs 18 mins
+Total Time: 16 hrs
 
-TeX           15 hrs 17 mins        ███████████████████▓░░░░░   78.57 %
-Markdown      1 hr 17 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.61 %
-Other         1 hr 8 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.87 %
-Python        1 hr 8 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.83 %
-CSV           20 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.77 %
+TeX           12 hrs 58 mins        ███████████████████░░░░░░   75.63 %
+Markdown      1 hr 20 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 %
+Other         1 hr 8 mins           █▓░░░░░░░░░░░░░░░░░░░░░░░   06.66 %
+Python        1 hr 8 mins           █▓░░░░░░░░░░░░░░░░░░░░░░░   06.62 %
+CSV           20 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.00 %
 ```
 
 <!--END_SECTION:waka-->
