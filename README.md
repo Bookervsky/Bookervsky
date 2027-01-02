@@ -3,15 +3,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 December 2026 - To: 31 December 2026
+From: 25 December 2026 - To: 01 January 2027
 
-Total Time: 31 hrs 46 mins
+Total Time: 28 hrs 16 mins
 
-TeX                 27 hrs 52 mins        █████████████████████▓░░░   86.19 %
-Python              2 hrs 24 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 %
-Other               34 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.77 %
-BibTeX              30 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.58 %
-LaTeX source file   22 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.16 %
+TeX        25 hrs 47 mins        ██████████████████████▓░░   90.27 %
+Python     1 hr 42 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.98 %
+BibTeX     21 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.23 %
+Other      17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.05 %
+Markdown   12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.72 %
 ```
 
 <!--END_SECTION:waka-->
